@@ -1,0 +1,10 @@
+com\yourapp\TestApp.class
+com\yourapp\TestConnection.class
+com\yourapp\MainApp.class
+com\yourapp\views\LoginView.class
+module-info.class
+com\yourapp\controllers\MainController.class
+com\yourapp\SimpleBackendTest.class
+com\yourapp\services\ApiService.class
+com\yourapp\views\RegisterView.class
+com\yourapp\views\DashboardView.class
